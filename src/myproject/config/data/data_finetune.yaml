@@ -1,0 +1,30 @@
+mode: finetune 
+cross_validation: False
+batch_size_train: 8
+num_workers: 2 
+seq_length : 524288
+bin_size: 32 
+target_length_b: 6144
+n: 5120 
+assembly: mm10
+train_chroms: [chr1, chr2, chr3, chr4, chr5] 
+eval_chroms: [chr16]
+test_chroms: [chr11]
+label_stats_path: /mnt/ssd_nvme/dossier_bigWig/label_stats_path.npz
+signal_bw_paths: 
+  - "/data/clement/BED/BED/BW/KL_D12_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D2_2_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D2W2_2_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D4_2_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D4_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D4W4_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D4W8_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_D8_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_W12_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_W2_2_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_W4_2_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_W4_smooth.bw"
+  - "/data/clement/BED/BED/BW/KL_W8_smooth.bw"
+
+  
+mappability_bw_path: "/home/clement/DATA/k36.Umap.MultiTrackMappability.bw"

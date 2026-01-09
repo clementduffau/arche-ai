@@ -1,0 +1,9 @@
+defaults:
+  - data: data_finetune
+  - model: model_sans_mask
+  - trainer: trainer_default
+  - wandb: wandb_default
+  - _self_
+
+seed: 42
+config :  #jean-zay or nothing

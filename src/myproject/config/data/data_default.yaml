@@ -1,0 +1,38 @@
+mode: tfrecord 
+fold_val: 4
+n_folds: 8
+fold_test : 3
+cross_validation : false
+
+train_subset_ratio: 1
+val_subset_ratio: 0.1
+test_subset_ratio: 0.5
+
+batch_size_train: 1
+num_workers: 2 # mettre a 1 pour le test si sur disque 
+
+pin_memory: true
+persistent_workers: true
+prefetch_factor: 2
+
+augment_rc : false
+augment_shift : 0
+shift_strategy : random  # average, random, stitch
+
+
+jsonl_dir: "/home/clement/DATA/jsonl_intervals2"
+jsonl_mouse_dir : "/mnt/ssd_nvme/tfrecords_mouse/mm10/jsonl_intervals"
+mappability_bw: "/home/clement/DATA/k36.Umap.MultiTrackMappability.bw"
+mappability_mouse_bw : "/mnt/ssd_nvme/tfrecords_mouse/mm10/mm10.umap.k36.bw"
+
+tfrecord_shuffle: true
+tfrecord_buffer_size: 10
+tfrecord_max_samples: null
+tfrecord_prefetch: 50
+
+#tfrecord_base_path: "/data/thomas/borzoi-ds/hg38/tfrecords"
+tfrecord_base_path : "/home/clement/DATA"
+tfrecord_rest_path : "/mnt/ssd_nvme/tfrecords"
+tfrecord_mouse_path : "/mnt/ssd_nvme/tfrecords_mouse/mm10/tfrecords"
+# tfrecord_base_path_test : "/data/thomas/borzoi-ds/hg38/tfrecords"
+webdataset_base_path: "/data/clement/borzoi/compressed_webdataset"

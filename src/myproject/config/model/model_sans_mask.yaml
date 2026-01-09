@@ -1,0 +1,36 @@
+
+train_params:
+  lr: 1e-3
+  batch_size_train: 8
+  batch_size_val: 4
+  max_epochs : 30
+  adam_beta1 : 0.9
+  adam_beta2 : 0.999
+  weight_decay : 1e-4
+  num_warmups : 200
+  num_workers: 2 
+  dropout_rate: 0
+  norm_type: none
+  kernel_initializer: lecun_normal
+  bn_momentum: 0.9
+  index_track : #[3608, 4215, 3104]
+  model_test_compare : flashzoi # borzoi, flashzoi
+  select_indices : false
+  # replace_indices : [4988, 4770, 3962]
+config_mask_labels : false
+config_mask_map: false
+num_tracks: 13 #7611
+from_scratch: false
+dl_train_lenght: 0 
+dl_val_lenght : 0
+scheduler_type : cosine # linear, cosinus, onecycle, plateau, None, cosine
+include_families :  # dnase, cage, chip_histone, rna, atac, chip_tf dans []
+mode : train
+metric_save : pearson # preds, pearson
+random_mask_prob : 
+map_shift : 18
+method_pearson : torchmetrics # torchmetrics, pearson_corr
+heads : 
+  # - human
+  - mouse
+resume_training : false # or false

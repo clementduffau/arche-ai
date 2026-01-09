@@ -1,0 +1,5 @@
+use: true
+project: retrain_borzoi
+tags: ["tfrecord", "borzoi"]
+log_model: false
+mode: online  #online
